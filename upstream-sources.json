@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "name": "anthropics-skills",
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "path": "skills",
+      "skills": [
+        "mcp-builder",
+        "claude-api",
+        "webapp-testing",
+        "frontend-design",
+        "algorithmic-art",
+        "canvas-design",
+        "theme-factory",
+        "web-artifacts-builder",
+        "skill-creator",
+        "brand-guidelines",
+        "slack-gif-creator",
+        "doc-coauthoring"
+      ]
+    }
+  ],
+  "lastSync": null
+}
