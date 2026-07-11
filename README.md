@@ -13,6 +13,7 @@ Curated collection of AI skills for Claude Code, sourced from [anthropics/skills
 | `frontend-design` | Production-grade UI design |
 | `web-artifacts-builder` | React/Vite/Tailwind artifact creation |
 | `skill-creator` | Meta-skill for creating and optimizing skills |
+| `setup-concierge` | Opus-led onboarding: interviews the user, then configures their profile, CLAUDE.md, skills, MCP servers, and environment |
 
 ### Design & Creative
 | Skill | Description |
