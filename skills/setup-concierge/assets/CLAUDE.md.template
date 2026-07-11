@@ -1,0 +1,27 @@
+<!--
+  Personalization section produced by the setup-concierge skill.
+  MERGE this into the repo's existing CLAUDE.md (append; don't overwrite the user's content).
+  Keep it terse — it's loaded into every session's context. Delete any section you have no real answer for.
+  Full detail lives in .claude/PROFILE.md.
+-->
+
+## About me
+- Call me: <name>
+- Role: <role>, working on <domain / current project>
+- Main goals with Claude Code: <goals>
+- Full profile: `.claude/PROFILE.md`
+
+## How I like to work
+- Communication: <terse | detailed | friendly | formal>
+- Autonomy: <just do it and report | check in on non-trivial changes | plan first>
+- Hard rules: <e.g. conventional commits, no force-push, always run tests, TypeScript only, British spelling>
+
+## Stack
+- Languages / frameworks: <...>
+- Package manager / test runner: <...>
+- Run the app: <command> · Run tests: <command>
+
+## Visual / brand defaults
+- Brand / favourite colour: <hex or name>  (accent for anything designed for me)
+- Aesthetic: <minimal | bold | playful | corporate>
+- Reach for <theme-factory | brand-guidelines | frontend-design> when styling matters

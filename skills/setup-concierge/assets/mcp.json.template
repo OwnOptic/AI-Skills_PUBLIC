@@ -1,0 +1,18 @@
+{
+  "//": "Project-scoped MCP servers produced by setup-concierge. Commit this at the repo root as .mcp.json. Keep only the servers the user actually uses. Never hard-code secrets — use ${ENV_VAR} expansion and tell the user which vars to set. A remote server needs BOTH a `type` and a `url`; a stdio server needs a `command`.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "${CLAUDE_PROJECT_DIR:-.}/assets"]
+    },
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "example-secured-api": {
+      "type": "http",
+      "url": "https://api.example.com/mcp",
+      "headers": { "Authorization": "Bearer ${EXAMPLE_API_TOKEN}" }
+    }
+  }
+}
