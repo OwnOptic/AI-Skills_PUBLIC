@@ -29,6 +29,11 @@ Curated collection of AI skills for Claude Code, sourced from [anthropics/skills
 |-------|-------------|
 | `doc-coauthoring` | Collaborative documentation workflow |
 
+### AI Infrastructure & Local LLMs
+| Skill | Description |
+|-------|-------------|
+| `ollama-mcp` | Route work to a local/cloud [Ollama](https://ollama.com) MCP server (8 tools: generate, vision, summarize, translate, web search, structured thinking, board of advisors, list models) to save tokens, work offline, and get multi-model perspectives. Ships the server + a full setup guide. |
+
 ## Installation
 
 ### Via sync script
@@ -45,6 +50,10 @@ cp -r skills/mcp-builder ~/.claude/.skills/
 
 ## Upstream Sources
 See [SOURCES.md](SOURCES.md) for attribution and last-synced commit SHAs.
+
+Skills sourced from upstream are listed in [`upstream-sources.json`](upstream-sources.json)
+and are overwritten by `sync-upstream.sh`. **Original skills** (e.g. `ollama-mcp`) are not
+listed there and are never touched by the sync - edit them freely in this repo.
 
 ## License
 Skills sourced from anthropics/skills are Apache 2.0 unless noted otherwise. See individual skill folders for specific license files.
