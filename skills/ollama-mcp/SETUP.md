@@ -41,6 +41,10 @@ Check what you have available:
 ollama list
 ```
 
+In the output, **cloud** models show `0.0GB` and a `:cloud` / `-cloud` tag (they run on
+Ollama's servers); **local** models show a real size in GB (pulled to your disk, run offline).
+See `reference/models-and-routing.md` for the full current roster and per-task routing.
+
 > Model names drift over time. The server ships one working roster as defaults; if a name
 > 404s, run `ollama list` and edit the defaults in `server/ollama_mcp.py` to match.
 
